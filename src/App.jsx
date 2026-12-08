@@ -2,8 +2,8 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import {
   ArrowDown, ArrowDownRight, ArrowRight, ArrowUpRight, Award, BrainCircuit,
-  BriefcaseBusiness, Check, Code2, ExternalLink, FileText, Github, GraduationCap,
-  Layers3, Linkedin, Mail, Menu, Network, Sparkles, X, Zap
+  BriefcaseBusiness, Check, Code2, ExternalLink, FileText, GraduationCap,
+  Layers3, Mail, Menu, Network, Sparkles, X, Zap
 } from 'lucide-react';
 import './App.css';
 
@@ -128,8 +128,8 @@ function App() {
             <a className="button button-quiet" href="/Tanuj_Resume11.pdf" target="_blank" rel="noreferrer"><FileText size={16}/> View résumé</a>
           </motion.div>
           <motion.div className="hero-socials" initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.55}}>
-            <a href="https://github.com/TanujWarwade" target="_blank" rel="noreferrer"><Github size={17}/> GitHub</a>
-            <a href="https://www.linkedin.com/in/tanuj-warwade-4351152b6/" target="_blank" rel="noreferrer"><Linkedin size={17}/> LinkedIn</a>
+            <a href="https://github.com/TanujWarwade" target="_blank" rel="noreferrer"><Code2 size={17}/> GitHub</a>
+            <a href="https://www.linkedin.com/in/tanuj-warwade-4351152b6/" target="_blank" rel="noreferrer"><Network size={17}/> LinkedIn</a>
             <a href="mailto:tanujwarwade17@gmail.com"><Mail size={17}/> Email</a>
           </motion.div>
         </div>
@@ -164,7 +164,7 @@ function App() {
         <div className="project-toolbar"><span>{String(visibleProjects.length).padStart(2,'0')} PROJECTS</span><div className="project-filters">{filters.map(filter=><button key={filter} className={activeFilter===filter?'selected':''} onClick={()=>setActiveFilter(filter)}>{filter}</button>)}</div></div>
         <div className="project-grid">{visibleProjects.map((project,i)=><motion.article className={'project-card '+(project.featured?'project-featured':'')} key={project.number} initial={{opacity:0,y:22}} whileInView={{opacity:1,y:0}} viewport={{once:true,amount:.12}} transition={{delay:(i%2)*.08,duration:.5}}>
           <div className={'project-art '+project.tone}><span className="project-art-grid"></span><span className="project-art-number">{project.number} / CASE STUDY</span><strong>{project.mark}</strong><span className="project-art-caption">{project.category}</span></div>
-          <div className="project-card-body"><div className="project-card-meta"><span>{project.category}</span>{project.featured&&<span className="featured-label">FEATURED</span>}</div><h3>{project.name}</h3><p>{project.description}</p><ul>{project.points.map(point=><li key={point}>{point}</li>)}</ul><div className="project-stack">{project.stack.map(tag=><span key={tag}>{tag}</span>)}</div><div className="project-actions"><a href={project.github} target="_blank" rel="noreferrer"><Github size={15}/> Source code <ArrowUpRight size={14}/></a>{project.demo&&<a className="demo-link" href={project.demo} target="_blank" rel="noreferrer">Live demo <ArrowUpRight size={14}/></a>}</div></div>
+          <div className="project-card-body"><div className="project-card-meta"><span>{project.category}</span>{project.featured&&<span className="featured-label">FEATURED</span>}</div><h3>{project.name}</h3><p>{project.description}</p><ul>{project.points.map(point=><li key={point}>{point}</li>)}</ul><div className="project-stack">{project.stack.map(tag=><span key={tag}>{tag}</span>)}</div><div className="project-actions"><a href={project.github} target="_blank" rel="noreferrer"><Code2 size={15}/> Source code <ArrowUpRight size={14}/></a>{project.demo&&<a className="demo-link" href={project.demo} target="_blank" rel="noreferrer">Live demo <ArrowUpRight size={14}/></a>}</div></div>
         </motion.article>)}</div>
       </section>
 
