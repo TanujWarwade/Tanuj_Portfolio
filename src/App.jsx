@@ -69,7 +69,7 @@ const skillGroups = [
   { title: 'AI & MACHINE LEARNING', icon: BrainCircuit, skills: ['Machine Learning', 'Natural Language Processing', 'PyTorch', 'Scikit-learn', 'Model Evaluation'] },
   { title: 'DATA & PROGRAMMING', icon: Code2, skills: ['Python', 'C++', 'JavaScript', 'SQL', 'Pandas', 'NumPy'] },
   { title: 'DEVELOPMENT', icon: Layers3, skills: ['React', 'Node.js', 'Express', 'MongoDB', 'HTML', 'CSS'] },
-  { title: 'TOOLS & WORKFLOW', icon: Network, skills: ['Tableau', 'Power BI', 'Git', 'GitHub', 'VS Code', 'Vercel', 'REST APIs'] }
+  { title: 'TOOLS & WORKFLOW', icon: Network, skills: ['Prompt Engineering', 'AI-assisted Development', 'Tableau', 'Power BI', 'Git', 'GitHub', 'VS Code', 'Vercel', 'REST APIs'] }
 ];
 
 const credentials = [
@@ -104,7 +104,7 @@ function App() {
 
   return <div className="portfolio">
     <header className="site-header">
-      <a className="wordmark" href="#home" aria-label="Tanuj Warwade home"><span className="wordmark-mark">T<span>.</span></span><span className="wordmark-name">TANUJ WARWADE<small>AI & ML ENGINEER</small></span></a>
+      <a className="wordmark" href="#home" aria-label="Tanuj Warwade home"><span className="wordmark-mark">T<span>.</span></span><span className="wordmark-name">TANUJ WARWADE<small>AI/ML ENGINEER · VIBE CODER</small></span></a>
       <nav className={menuOpen ? 'main-nav open' : 'main-nav'} aria-label="Main navigation">
         {navItems.map(([label, href]) => <a key={href} href={href} onClick={() => setMenuOpen(false)}>{label}</a>)}
         <a className="nav-resume" href="/Tanuj_Resume11.pdf" target="_blank" rel="noreferrer">RESUME <ArrowUpRight size={14}/></a>
@@ -118,11 +118,11 @@ function App() {
         <div className="hero-glow hero-glow-one" aria-hidden="true"></div><div className="hero-glow hero-glow-two" aria-hidden="true"></div>
         <div className="hero-content">
           <motion.div className="availability" initial={{opacity:0,y:12}} animate={{opacity:1,y:0}} transition={{duration:.6}}>
-            <span className="status-dot"></span> BUILDING • LEARNING • ITERATING
+            <span className="status-dot"></span> AI-ASSISTED BUILDER • PROMPT-DRIVEN
           </motion.div>
           <motion.p className="hero-kicker" initial={{opacity:0,y:15}} animate={{opacity:1,y:0}} transition={{delay:.08}}>HELLO, I'M TANUJ WARWADE</motion.p>
           <motion.h1 initial={{opacity:0,y:25}} animate={{opacity:1,y:0}} transition={{delay:.16,duration:.75}}>Building the<br/><span>intelligence</span><br/>behind better ideas<span className="hero-period">.</span></motion.h1>
-          <motion.p className="hero-description" initial={{opacity:0,y:18}} animate={{opacity:1,y:0}} transition={{delay:.28}}>AI & Machine Learning Engineer in the making. I turn data, code and curiosity into thoughtful digital products that solve real-world problems.</motion.p>
+          <motion.p className="hero-description" initial={{opacity:0,y:18}} animate={{opacity:1,y:0}} transition={{delay:.28}}>AI & ML engineering student and vibe coder. I turn ideas into digital products using clear prompts, AI-powered tools and hands-on iteration—then test, refine and ship what works.</motion.p>
           <motion.div className="hero-actions" initial={{opacity:0,y:16}} animate={{opacity:1,y:0}} transition={{delay:.38}}>
             <a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17}/></a>
             <a className="button button-quiet" href="/Tanuj_Resume11.pdf" target="_blank" rel="noreferrer"><FileText size={16}/> View résumé</a>
@@ -141,7 +141,7 @@ function App() {
             <div className="visual-card-bottom"><div><strong>Tanuj Warwade</strong><span>AI / ML • SOFTWARE • DATA</span></div><span className="visual-arrow"><ArrowUpRight size={21}/></span></div>
           </div>
           <div className="floating-chip chip-top"><BrainCircuit size={16}/> INTELLIGENT SYSTEMS</div>
-          <div className="floating-chip chip-bottom"><Code2 size={16}/> BUILT WITH PURPOSE</div>
+          <div className="floating-chip chip-bottom"><Sparkles size={16}/> PROMPT → PRODUCT</div>
         </motion.div>
         <div className="hero-bottom"><span>BASED IN BHOPAL, INDIA</span><a href="#about">SCROLL TO EXPLORE <ArrowDown size={14}/></a><span>01 — 06</span></div>
       </section>
@@ -149,7 +149,7 @@ function App() {
       <section className="intro section-wrap" id="about">
         <SectionHeading index="01" eyebrow="A LITTLE ABOUT ME" title={<>Curiosity into<br/><em>capability.</em></>} subtitle="I’m an engineering student focused on building a strong foundation in AI, machine learning and software development."/>
         <div className="about-layout">
-          <div className="about-copy"><p className="large-copy">I enjoy working at the intersection of <span>data, intelligence and engineering.</span></p><p>From exploring machine-learning workflows to building full-stack applications, I like understanding a problem deeply and shaping a practical solution around it. My approach is grounded in curiosity, continuous learning and building things that are useful beyond the screen.</p><p>Currently pursuing B.Tech in Artificial Intelligence & Machine Learning at Bansal Institute of Science & Technology, Bhopal.</p><a className="text-link" href="https://github.com/TanujWarwade" target="_blank" rel="noreferrer">Explore my GitHub <ArrowUpRight size={16}/></a></div>
+          <div className="about-copy"><p className="large-copy">I enjoy working at the intersection of <span>data, intelligence and engineering.</span></p><p>I’m a prompt-driven, AI-assisted builder—often called a vibe coder. I use natural-language prompts and AI development tools to turn ideas into working interfaces and applications, then guide the process through testing, debugging and iteration. I enjoy combining this fast-building workflow with my growing foundation in AI, machine learning and software engineering.</p><p>Currently pursuing B.Tech in Artificial Intelligence & Machine Learning at Bansal Institute of Science & Technology, Bhopal.</p><a className="text-link" href="https://github.com/TanujWarwade" target="_blank" rel="noreferrer">Explore my GitHub <ArrowUpRight size={16}/></a></div>
           <div className="about-facts"><div className="fact-card"><span>01 / EDUCATION</span><GraduationCap/><strong>B.Tech — AI & ML</strong><small>2024 — 2028</small></div><div className="fact-card"><span>02 / ACADEMICS</span><Award/><strong>6.7 CGPA</strong><small>Through 4th semester</small></div><div className="fact-card"><span>03 / FOCUS</span><Zap/><strong>Applied AI</strong><small>Models · Data · Products</small></div><div className="fact-card"><span>04 / APPROACH</span><Sparkles/><strong>Build & iterate</strong><small>Learn by doing</small></div></div>
         </div>
       </section>
