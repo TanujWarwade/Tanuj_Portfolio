@@ -135,10 +135,22 @@ function App() {
         </div>
         <motion.div className="hero-visual" initial={{opacity:0,x:35}} animate={{opacity:1,x:0}} transition={{delay:.22,duration:.8}}>
           <div className="visual-card">
+            <div className="visual-card-top">
+              <span>PROFILE / 001</span>
+              <span className="visual-live"><i /> OPEN TO OPPORTUNITIES</span>
+            </div>
             <div className="portrait-frame">
               <img src="/tanuj-hero.jpg" alt="Portrait of Tanuj Warwade" />
             </div>
+            <div className="visual-card-bottom">
+              <div><strong>Tanuj Warwade</strong><span>AI / ML · SOFTWARE · DATA</span></div>
+              <span className="visual-arrow"><ArrowUpRight size={20}/></span>
+            </div>
           </div>
+          <div className="visual-orbit orbit-one" aria-hidden="true"></div>
+          <div className="visual-orbit orbit-two" aria-hidden="true"></div>
+          <div className="floating-chip chip-top"><BrainCircuit size={16}/> INTELLIGENT SYSTEMS</div>
+          <div className="floating-chip chip-bottom"><Code2 size={16}/> BUILT WITH PURPOSE</div>
         </motion.div>
         <div className="hero-bottom"><span>BASED IN BHOPAL, INDIA</span><a href="#about">SCROLL TO EXPLORE <ArrowDown size={14}/></a><span>01 — 06</span></div>
       </section>
