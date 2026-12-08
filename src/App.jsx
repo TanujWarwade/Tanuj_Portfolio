@@ -136,7 +136,7 @@ function App() {
         <motion.div className="hero-visual" initial={{opacity:0,x:35}} animate={{opacity:1,x:0}} transition={{delay:.22,duration:.8}}>
           <div className="visual-card">
             <div className="portrait-frame">
-              <img src="/tanuj-photo.png" alt="Portrait of Tanuj Warwade" />
+              <img src="/tanuj-hero.jpg" alt="Portrait of Tanuj Warwade" />
             </div>
           </div>
         </motion.div>
