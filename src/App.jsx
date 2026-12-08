@@ -69,7 +69,7 @@ const skillGroups = [
   { title: 'AI & MACHINE LEARNING', icon: BrainCircuit, skills: ['Machine Learning', 'Natural Language Processing', 'PyTorch', 'Scikit-learn', 'Model Evaluation'] },
   { title: 'DATA & PROGRAMMING', icon: Code2, skills: ['Python', 'C++', 'JavaScript', 'SQL', 'Pandas', 'NumPy'] },
   { title: 'DEVELOPMENT', icon: Layers3, skills: ['React', 'Node.js', 'Express', 'MongoDB', 'HTML', 'CSS'] },
-  { title: 'TOOLS & WORKFLOW', icon: Network, skills: ['Git', 'GitHub', 'VS Code', 'Vercel', 'REST APIs'] }
+  { title: 'TOOLS & WORKFLOW', icon: Network, skills: ['Tableau', 'Power BI', 'Git', 'GitHub', 'VS Code', 'Vercel', 'REST APIs'] }
 ];
 
 const credentials = [
