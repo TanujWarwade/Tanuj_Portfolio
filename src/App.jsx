@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import {
-  ArrowDown, ArrowDownRight, ArrowRight, ArrowUpRight, Award, BrainCircuit,
+  ArrowDown, ArrowDownRight, ArrowRight, ArrowUp, ArrowUpRight, Award, BrainCircuit,
   BriefcaseBusiness, Check, Code2, ExternalLink, FileText, GraduationCap,
   Layers3, Mail, Menu, Network, Sparkles, X, Zap
 } from 'lucide-react';
